@@ -1,0 +1,6 @@
+{
+  "name": "তানভীর আহমেদ — Personal Bio & Portfolio",
+  "description": "আধুনিক, মিনিমালিস্ট বেন্টো গ্রিড পার্সোনাল বায়ো, পোর্টফোলিও ও নিরাপদ অ্যাডমিন ম্যানেজমেন্ট সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
